@@ -41,10 +41,9 @@ printf '  %s┌ %sAbout%s ────────────────┐ �
   "$DIM" "$TITLE" "$DIM" "$TITLE" "$DIM" "$R"
 row '' '' ''
 row "G'day! I'm Damon."      'GitHub'   'github.com/damengrandom'
-row '12 years shipping web'  'LinkedIn' 'linkedin.com/in/damon-wu-aab280107'
-row 'products. Now I build'  'Agents'   'github.com/damengrandom/oh-my-workers'
-row 'AI agents for real'     'Podcast'  'ranpod.vercel.app'
-row 'business problems.'     ''         ''
+row '12 years in web. Now'   'LinkedIn' 'linkedin.com/in/damon-wu-aab280107'
+row 'I build AI agents.'     'Agents'   'github.com/damengrandom/oh-my-workers'
+row 'Current home page'      'Profile'  'https://dameng.vercel.app'
 row '' '' ''
 printf '  %s└───────────────────────┘ └──────────┴───────────────────────────────────────┘%s\n' "$DIM" "$R"
 
