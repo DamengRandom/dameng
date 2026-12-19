@@ -1,0 +1,9 @@
+{
+  "routes": [
+    {
+      "src": "/",
+      "has": [{ "type": "header", "key": "user-agent", "value": "curl/.*" }],
+      "dest": "/curl.txt"
+    }
+  ]
+}
